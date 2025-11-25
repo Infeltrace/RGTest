@@ -1,0 +1,42 @@
+<!--
+ - Created by DmytroFedorenko on 19.11.2025.
+ -->
+<!-- Lightning Flow Screen -->
+<template>
+
+    <template if:true={isShowError}>
+        <div class="custom-toast slds-theme_error">
+            <div class="slds-notify__content">
+                <strong class="slds-text-heading_small"> {flowLabel} </strong>
+                <h2 class="slds-text-heading_small"> {flowMessage} </h2>
+            </div>
+
+            <button class="custom-close-button"
+                    onclick={closeToast}
+                    title="Close">
+                <lightning-icon icon-name="utility:close" size="x-small"></lightning-icon>
+            </button>
+        </div>
+    </template>
+
+    <template if:true={isShowIframe}>
+        <div class=" slds-grid slds-grid_align-center slds-grid_vertical-align-center slds-size_1-of-1">
+            <iframe
+                    width={widthPx}
+                    height={heightPx}
+                    src={iframeUrl}
+                    sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+                    onload={handleIframeLoad}
+                    onerror={handleIframeError}
+
+            ></iframe>
+        </div>
+    </template>
+    <template if:true={isShowSpinner}>
+        <lightning-spinner
+                alternative-text="Loading..."
+                size="large"
+        ></lightning-spinner>
+    </template>
+
+</template>

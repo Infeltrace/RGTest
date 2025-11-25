@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>65.0</apiVersion>
+    <description>Lightning Flow Screen</description>
+    <isExposed>true</isExposed>
+    <masterLabel>Lightning Flow Screen</masterLabel>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="configDeveloperName" type="String" label="Configuration Name" required="true" default="someValue" placeholder="Enter config name"/>
+            <property name="flowMessage" type="String" label="Flow message" placeholder="Something isn't wrong"/>
+            <property name="heightPx" type="Integer" label="iFrame heigh(Px)" default="200"/>
+            <property name="widthPx" type="Integer" label="iFrame width(Px)" default="300"/>
+
+            <property name="showHeader"
+                      type="Boolean"
+                      label="Is header shown"/>
+
+            <property name="allowRefresh"
+                      type="Boolean"
+                      label="Allow to refresh"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

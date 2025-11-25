@@ -1,0 +1,35 @@
+.custom-toast {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    display: inline-flex;
+    align-items: flex-start;
+    padding: 0.75rem 2rem 0.75rem 1rem;
+    border-radius: 0.25rem;
+
+    max-width: 90%;
+    background: var(--slds-g-color-error-50, #ba0517);
+}
+
+.custom-close-button {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    width: 14px;
+    height: 14px;
+}
+
+.custom-close-button lightning-icon {
+    --sds-c-icon-color-foreground-default: #333;
+    width: 14px;
+    height: 14px;
+}
